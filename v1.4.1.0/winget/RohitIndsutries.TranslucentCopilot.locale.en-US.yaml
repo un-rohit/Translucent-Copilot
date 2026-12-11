@@ -1,0 +1,29 @@
+PackageIdentifier: RohitIndsutries.TranslucentCopilot
+PackageVersion: 1.4.1.0
+PackageLocale: en-US
+Publisher: Rohit Indsutries
+PublisherUrl: https://www.livecopilot.in
+PublisherSupportUrl: https://www.livecopilot.in/docs
+PrivacyUrl: https://www.livecopilot.in/privacy
+PackageName: Translucent Copilot
+PackageUrl: https://www.livecopilot.in
+License: Proprietary
+LicenseUrl: https://www.livecopilot.in/terms
+Copyright: Copyright (c) 2026 Rohit Industries. All rights reserved.
+ShortDescription: Stealth Real-Time AI Assistant for Live Technical Interviews, Meetings & Voice Prep.
+Description: >-
+  Translucent Copilot is a lightweight, stealth real-time AI desktop assistant for Windows.
+  It transcribes live system audio and meetings locally, provides instantaneous AI assistance,
+  AI mock voice practice with STAR coaching, and automated interview report scorecards.
+Moniker: translucent-copilot
+Tags:
+  - ai
+  - copilot
+  - interview
+  - stealth
+  - meeting-assistant
+  - whisper
+  - speech-to-text
+ReleaseNotesUrl: https://github.com/un-rohit/Translucent-Copilot/releases/tag/v1.4.1.0
+ManifestType: defaultLocale
+ManifestVersion: 1.6.0
