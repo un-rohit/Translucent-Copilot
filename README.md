@@ -1,60 +1,30 @@
-# Translucent Copilot — Release v1.0.0 (x64 & ARM64)
+## What's New in Translucent Copilot v1.4.1.0
 
-Official multi-format Windows distribution release for **Translucent Copilot** (Microsoft Store ID: `9PBMDFDBJ14F`, PFN: `RohitIndsutries.TranslucentCopilot_qa4b4tr0s02ze`).
-
----
-
-## 📦 Package Distribution Files
-
-### Windows 64-bit (x64 / AMD64)
-| File Name | Format | Purpose | Size |
-| :--- | :--- | :--- | :--- |
-| **`Translucent-Copilot-v1.0.0-Setup-x64.exe`** | Setup Wizard | Standard graphical Windows installer with desktop & start menu shortcuts | 203.26 MB |
-| **`Translucent-Copilot-v1.0.0-Standalone-x64.exe`** | Single Portable EXE | Standalone zero-installation executable. Click and run anywhere. | 152.17 MB |
-| **`Translucent-Copilot-v1.0.0-Portable-x64.zip`** | Portable ZIP Bundle | Portable archive with Whisper AI speech model and trust certificate | 207.04 MB |
-| **`Translucent-Copilot-v1.0.0-x64.msix`** | Signed MSIX Package | Direct Windows Modern App package (Authenticode signed with DigiCert timestamp) | 218.15 MB |
-| **`Translucent-Copilot-v1.0.0-MSStore.msix`** | Microsoft Store MSIX | Official submission package for Microsoft Partner Center | 218.15 MB |
-
-### Windows on ARM (ARM64 Snapdragon X / Surface Pro)
-| File Name | Format | Purpose | Size |
-| :--- | :--- | :--- | :--- |
-| **`Translucent-Copilot-v1.0.0-Setup-ARM64.exe`** | Setup Wizard | Native ARM64 installer wizard optimized for Snapdragon X Elite / Plus | 134.37 MB |
-| **`Translucent-Copilot-v1.0.0-Standalone-ARM64.exe`**| Single Portable EXE | Native ARM64 zero-installation single-file executable | 74.53 MB |
-| **`Translucent-Copilot-v1.0.0-Portable-ARM64.zip`** | Portable ZIP Bundle | Native ARM64 archive with companion Whisper AI model | 135.90 MB |
-| **`Translucent-Copilot-v1.0.0-ARM64.msix`** | Signed MSIX Package | Native ARM64 Windows Modern App package (Signed & timestamped) | 136.69 MB |
-| **`Translucent-Copilot-v1.0.0-MSStore-ARM64.msix`** | Microsoft Store MSIX | Official ARM64 submission package for Microsoft Partner Center | 136.69 MB |
-
-### Universal Automation & Verification
-| File Name | Format | Purpose | Size |
-| :--- | :--- | :--- | :--- |
-| **`Install-TranslucentCopilot.ps1`** | PowerShell Script | 1-command auto-detecting remote installer (x64 / ARM64) | 1.8 KB |
-| **`winget/`** | WinGet Manifests | Official Windows Package Manager YAML manifests | Small |
-| **`SHA256-CHECKSUMS.txt`** | Integrity Hashes | Official cryptographic verification checksums | Small |
+### Transparent AI Minutes & Billing Parity
+- **2×10 Min Free Trial + 10 AI Minutes**: Updated free trial structure to 2 sessions × 10 min Live Copilot + 10 AI Practice minutes across Windows Desktop and Web.
+- **Zero Hidden Deductions**: Live Copilot calls (`live_session`) no longer deduct AI minutes for streamed answers or screen OCR snips, and AI Practice / Toolkit sessions (`session_included`) no longer deduct extra `-1 AI min` per sub-call or TTS line.
+- **New 5-Minute AI Practice Option**: Choose **5 min (1 AI min)**, **10 min (2 AI min)**, **20 min (4 AI min)**, or **30 min (6 AI min)** with questions, Cloud TTS, STT, and final scorecard included.
+- **Unified Server-Configured Toolkit Costs**: Standardized **Daily Speaking Drill**, **LinkedIn & Cover Letter**, **Jobs for You Search**, **Resume & ATS Fixer**, **7-Day Company Pack**, and **Salary Negotiation** to 2 AI minutes (0 AI minutes for Resume Knowledge Extraction), configurable dynamically from the Admin Console.
+- **x64 & ARM64 Native Builds**: Full native Windows x64 and ARM64 installers (`Setup.exe` & `MSIX`).
 
 ---
 
-## ⚡ Installation Options
-
-### 1. PowerShell One-Line Install (Auto-Detects Architecture)
+### Install via PowerShell
 ```powershell
-irm https://livecopilot.in/install.ps1 | iex
+irm https://www.livecopilot.in/install.ps1 | iex
 ```
 
-### 2. WinGet Windows Package Manager
-```cmd
-winget install RohitIndsutries.TranslucentCopilot
-```
-
-### 3. Microsoft Store
-Open Microsoft Store and search for `Translucent Copilot` (Store ID: `9PBMDFDBJ14F`) or install via ms-windows-store link:
-```
-ms-windows-store://pdp/?productid=9PBMDFDBJ14F
-```
+### Install via Microsoft Store
+- [Translucent Copilot on Microsoft Store](https://apps.microsoft.com/store/detail/9PBMDFDBJ14F)
 
 ---
 
-## 🔒 Security & Code Signing
-All executables and MSIX packages are digitally signed:
-* **Publisher:** CN=553DB1FB-303D-4A71-8134-F23C9F4790EE (Rohit Indsutries)
-* **Timestamp Authority:** DigiCert SHA-256 Trusted RFC 3161 Timestamp Responder
-* **Validation:** Verified via Microsoft signtool.exe
+### Downloads & SHA-256 Checksums
+| File | Architecture | Size | SHA-256 |
+| --- | --- | --- | --- |
+| `Translucent-Copilot-v1.4.1.0-Setup-x64.exe` | Windows x64 | 135.18 MB | `69335FEA94A218338F5D42A7A57EF7CB7800EFAACC93151EB159AEE25D214B1F` |
+| `Translucent-Copilot-v1.4.1.0-Setup-ARM64.exe` | Windows ARM64 | 131.09 MB | `C634CB7F17B6E757E1404D977EBC35022003B4A85516A7B8922207277002CBF3` |
+| `Translucent-Copilot-v1.4.1.0-x64.msix` | Windows x64 (MSIX) | 141.84 MB | `396ECE44C42DE529C65487D1A70B4448D1EEE5B3963AB587B0FCE17BDC0DC349` |
+| `Translucent-Copilot-v1.4.1.0-ARM64.msix` | Windows ARM64 (MSIX) | 138.05 MB | `65447491FF578264E58F02CECB957C5F536899BE7A52CB0663F14313D6477210` |
+| `Install-TranslucentCopilot.ps1` | PowerShell Installer | — | See `SHA256-CHECKSUMS.txt` |
+| `SHA256-CHECKSUMS.txt` | Checksums | — | — |
