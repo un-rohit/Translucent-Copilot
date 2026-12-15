@@ -3,7 +3,7 @@
 **Real-Time AI Meeting Assistant, Voice Mock Interviewer & Career Preparation Software for Windows (`x64` & `ARM64`), Web, macOS & Android**
 
 [![Website](https://img.shields.io/badge/Website-livecopilot.in-D85A30?style=flat-square)](https://www.livecopilot.in)
-[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-Translucent%20Copilot-0078D4?style=flat-square&logo=microsoft)](https://apps.microsoft.com/store/detail/9PBMDFDBJ14F)
+[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-Translucent%20Live-0078D4?style=flat-square&logo=microsoft)](https://apps.microsoft.com/store/detail/9P7MD060DPCZ?cid=DevShareMCLPCS)
 [![Latest Version](https://img.shields.io/badge/Latest%20Release-v1.4.2.0-EF9F27?style=flat-square)](https://github.com/un-rohit/Translucent-Copilot/releases/tag/v1.4.2.0)
 [![Platforms](https://img.shields.io/badge/Windows-x64%20%26%20ARM64-0B1220?style=flat-square)](#download--install)
 
@@ -27,7 +27,7 @@
 ## Download & Install
 
 ### Option 1: Microsoft Store (Recommended)
-- **[Download Translucent Copilot from Microsoft Store (`9PBMDFDBJ14F`)](https://apps.microsoft.com/store/detail/9PBMDFDBJ14F)**
+- **[Download Translucent Live from Microsoft Store (`9P7MD060DPCZ`)](https://apps.microsoft.com/store/detail/9P7MD060DPCZ?cid=DevShareMCLPCS)** · WinGet: `winget install "Translucent Live"`
 
 ### Option 2: Windows Setup Wizard (`.exe`) or `.msix` (`v1.4.2.0`)
 - **Windows 10 / 11 (x64 — Intel & AMD)**:
