@@ -4,7 +4,7 @@
 
 [![Website](https://img.shields.io/badge/Website-livecopilot.in-D85A30?style=flat-square)](https://www.livecopilot.in)
 [![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-Translucent%20Copilot-0078D4?style=flat-square&logo=microsoft)](https://apps.microsoft.com/store/detail/9PBMDFDBJ14F)
-[![Release](https://img.shields.io/badge/Release-v1.4.1.0-EF9F27?style=flat-square)](https://github.com/un-rohit/Translucent-Copilot/releases/tag/v1.4.1.0)
+[![Release](https://img.shields.io/badge/Release-v1.4.2.0-EF9F27?style=flat-square)](https://github.com/un-rohit/Translucent-Copilot/releases/tag/v1.4.2.0)
 [![Platforms](https://img.shields.io/badge/Windows-x64%20%26%20ARM64-0B1220?style=flat-square)](#install--download)
 
 Translucent Copilot is a lightweight, discreet AI desktop copilot and interview preparation suite built for technical interviews, sales calls, client meetings, and career preparation. It runs natively on Windows 10 & 11 (**x64** and **ARM64 / Copilot+ PCs**) and syncs seamlessly with your **Web Portal** at [livecopilot.in](https://www.livecopilot.in).
@@ -42,8 +42,9 @@ Translucent Copilot is a lightweight, discreet AI desktop copilot and interview 
 
 ---
 
-## What's New in v1.4.1.0
+## What's New in v1.4.2.0
 
+- **In-App Updates for Microsoft Store & MSIX Installs**: Enabled startup and manual **Settings → About & Help → Check for Updates** queries against GitHub Releases so all installs (including Microsoft Store & MSIX) can upgrade to the latest release in one click.
 - **2×10 Min Free Trial + 10 AI Minutes**: New accounts start with 2 sessions × 10 min Live Copilot + 10 AI Practice minutes across Windows Desktop and Web.
 - **Transparent Billing Parity**: Eliminated per-subcall `-1 AI min` deductions on Live Copilot streams/OCR and inside AI Practice / Toolkit sessions.
 - **5-Minute AI Practice Mode**: Added **5 min (1 AI min)** option alongside 10 / 20 / 30 min sessions.
@@ -63,23 +64,23 @@ Install **Translucent Copilot** directly from the Microsoft Store for automatic 
 irm https://www.livecopilot.in/install.ps1 | iex
 ```
 
-### Direct Installers (v1.4.1.0)
-- **Windows x64 (Intel & AMD)**: [Setup Wizard (.exe)](https://github.com/un-rohit/Translucent-Copilot/releases/download/v1.4.1.0/Translucent-Copilot-v1.4.1.0-Setup-x64.exe) · [Direct MSIX (.msix)](https://github.com/un-rohit/Translucent-Copilot/releases/download/v1.4.1.0/Translucent-Copilot-v1.4.1.0-x64.msix)
-- **Windows ARM64 (Copilot+ / Snapdragon X)**: [Setup Wizard (.exe)](https://github.com/un-rohit/Translucent-Copilot/releases/download/v1.4.1.0/Translucent-Copilot-v1.4.1.0-Setup-ARM64.exe) · [Direct MSIX (.msix)](https://github.com/un-rohit/Translucent-Copilot/releases/download/v1.4.1.0/Translucent-Copilot-v1.4.1.0-ARM64.msix)
-- **All Releases & Notes**: [GitHub Releases (`v1.4.1.0`)](https://github.com/un-rohit/Translucent-Copilot/releases/tag/v1.4.1.0) · [Web Downloads Page](https://www.livecopilot.in/downloads)
+### Direct Installers (v1.4.2.0)
+- **Windows x64 (Intel & AMD)**: [Setup Wizard (.exe)](https://github.com/un-rohit/Translucent-Copilot/releases/download/v1.4.2.0/Translucent-Copilot-v1.4.2.0-Setup-x64.exe) · [Direct MSIX (.msix)](https://github.com/un-rohit/Translucent-Copilot/releases/download/v1.4.2.0/Translucent-Copilot-v1.4.2.0-x64.msix)
+- **Windows ARM64 (Copilot+ / Snapdragon X)**: [Setup Wizard (.exe)](https://github.com/un-rohit/Translucent-Copilot/releases/download/v1.4.2.0/Translucent-Copilot-v1.4.2.0-Setup-ARM64.exe) · [Direct MSIX (.msix)](https://github.com/un-rohit/Translucent-Copilot/releases/download/v1.4.2.0/Translucent-Copilot-v1.4.2.0-ARM64.msix)
+- **All Releases & Notes**: [GitHub Releases (`v1.4.2.0`)](https://github.com/un-rohit/Translucent-Copilot/releases/tag/v1.4.2.0) · [Web Downloads Page](https://www.livecopilot.in/downloads)
 
 ---
 
-## SHA-256 Checksums (`v1.4.1.0`)
+## SHA-256 Checksums (`v1.4.2.0`)
 
 | File | Architecture | Size | SHA-256 |
 | --- | --- | --- | --- |
-| `Translucent-Copilot-v1.4.1.0-Setup-x64.exe` | Windows x64 | 135.18 MB | `69335FEA94A218338F5D42A7A57EF7CB7800EFAACC93151EB159AEE25D214B1F` |
-| `Translucent-Copilot-v1.4.1.0-Setup-ARM64.exe` | Windows ARM64 | 131.09 MB | `C634CB7F17B6E757E1404D977EBC35022003B4A85516A7B8922207277002CBF3` |
-| `Translucent-Copilot-v1.4.1.0-x64.msix` | Windows x64 (MSIX) | 141.84 MB | `396ECE44C42DE529C65487D1A70B4448D1EEE5B3963AB587B0FCE17BDC0DC349` |
-| `Translucent-Copilot-v1.4.1.0-ARM64.msix` | Windows ARM64 (MSIX) | 138.05 MB | `65447491FF578264E58F02CECB957C5F536899BE7A52CB0663F14313D6477210` |
-| `Translucent-Copilot-v1.4.1.0-MSStore.msix` | Windows x64 (Store) | 141.83 MB | `3F0614B94F4154453246F89B4450D72E96A8A2C13C366A7E230B5A1FBACC22F5` |
-| `Translucent-Copilot-v1.4.1.0-MSStore-ARM64.msix` | Windows ARM64 (Store) | 138.04 MB | `711E7424BE7C599F319D4C052B40B3CA32C1B52DF1458101F4D44EA065A67DE4` |
+| `Translucent-Copilot-v1.4.2.0-Setup-x64.exe` | Windows x64 | 135.20 MB | `E3A884411F4C5EB80551D1BDC6FD46430D9E0336030B0034E14179CB1B35E048` |
+| `Translucent-Copilot-v1.4.2.0-Setup-ARM64.exe` | Windows ARM64 | 131.10 MB | `22182C72C17858424F79DC84854E4CCA3A4EB5006DF00F8146543E6A08EA0498` |
+| `Translucent-Copilot-v1.4.2.0-x64.msix` | Windows x64 (MSIX) | 141.85 MB | `CAC11CEF06816C88791A4CEF0AA5B9CBAB2F45135BD12A32B9C12CB1C6C0710E` |
+| `Translucent-Copilot-v1.4.2.0-ARM64.msix` | Windows ARM64 (MSIX) | 138.05 MB | `F58FE12233AEC4B3725FABFE9F7B971F60472ED664AC02B486FC95F03190E2EF` |
+| `Translucent-Copilot-v1.4.2.0-MSStore.msix` | Windows x64 (Store) | 141.84 MB | `17CEC18BA8B658EA2CB102A6A0997613606A72B4BB8C24F562C90CECED76D409` |
+| `Translucent-Copilot-v1.4.2.0-MSStore-ARM64.msix` | Windows ARM64 (Store) | 138.04 MB | `D6EF9AD5F22FC1987A294F8E0B1486032F90C7839E8CC840752557BA2B241585` |
 
 ---
 

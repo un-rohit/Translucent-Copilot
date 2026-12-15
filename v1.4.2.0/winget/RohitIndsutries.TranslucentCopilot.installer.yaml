@@ -1,0 +1,33 @@
+PackageIdentifier: RohitIndsutries.TranslucentCopilot
+PackageVersion: 1.4.2.0
+Installers:
+  - Architecture: x64
+    InstallerType: msix
+    InstallerUrl: https://github.com/un-rohit/Translucent-Copilot/releases/download/v1.4.2.0/Translucent-Copilot-v1.4.2.0-x64.msix
+    InstallerSha256: CAC11CEF06816C88791A4CEF0AA5B9CBAB2F45135BD12A32B9C12CB1C6C0710E
+    SignatureSha256: A15BE177F66CE0B0A6F5EDAA6FAEA9DEB4307A7CC920D45025321E2E3FE5D67C
+    PackageFamilyName: RohitIndsutries.TranslucentCopilot_qa4b4tr0s02ze
+    MinimumOSVersion: 10.0.17763.0
+  - Architecture: arm64
+    InstallerType: msix
+    InstallerUrl: https://github.com/un-rohit/Translucent-Copilot/releases/download/v1.4.2.0/Translucent-Copilot-v1.4.2.0-ARM64.msix
+    InstallerSha256: F58FE12233AEC4B3725FABFE9F7B971F60472ED664AC02B486FC95F03190E2EF
+    SignatureSha256: 82669534D480631CCD432738D786A7408A8296AE2C5FEA391BC7704467AB9894
+    PackageFamilyName: RohitIndsutries.TranslucentCopilot_qa4b4tr0s02ze
+    MinimumOSVersion: 10.0.17763.0
+  - Architecture: x64
+    InstallerType: inno
+    InstallerUrl: https://github.com/un-rohit/Translucent-Copilot/releases/download/v1.4.2.0/Translucent-Copilot-v1.4.2.0-Setup-x64.exe
+    InstallerSha256: E3A884411F4C5EB80551D1BDC6FD46430D9E0336030B0034E14179CB1B35E048
+    InstallerSwitches:
+      Silent: /VERYSILENT /SUPPRESSMSGBOXES /NORESTART
+      SilentWithProgress: /SILENT /SUPPRESSMSGBOXES /NORESTART
+  - Architecture: arm64
+    InstallerType: inno
+    InstallerUrl: https://github.com/un-rohit/Translucent-Copilot/releases/download/v1.4.2.0/Translucent-Copilot-v1.4.2.0-Setup-ARM64.exe
+    InstallerSha256: 22182C72C17858424F79DC84854E4CCA3A4EB5006DF00F8146543E6A08EA0498
+    InstallerSwitches:
+      Silent: /VERYSILENT /SUPPRESSMSGBOXES /NORESTART
+      SilentWithProgress: /SILENT /SUPPRESSMSGBOXES /NORESTART
+ManifestType: installer
+ManifestVersion: 1.6.0
