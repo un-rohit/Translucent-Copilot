@@ -3,11 +3,11 @@
 **Real-Time AI Meeting Assistant, Voice Mock Interviewer & Career Preparation Software for Windows (`x64` & `ARM64`), Web, macOS & Android**
 
 [![Website](https://img.shields.io/badge/Website-livecopilot.in-D85A30?style=flat-square)](https://www.livecopilot.in)
-[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-Translucent%20Live-0078D4?style=flat-square&logo=microsoft)](https://apps.microsoft.com/store/detail/9P7MD060DPCZ?cid=DevShareMCLPCS)
-[![Latest Version](https://img.shields.io/badge/Latest%20Release-v1.4.2.0-EF9F27?style=flat-square)](https://github.com/un-rohit/Translucent-Copilot/releases/tag/v1.4.2.0)
+[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-Translucent%20Copilot-0078D4?style=flat-square&logo=microsoft)](https://apps.microsoft.com/store/detail/9PBMDFDBJ14F?cid=DevShareMCLPCS)
+[![Latest Version](https://img.shields.io/badge/Latest%20Release-v1.5.1.0-EF9F27?style=flat-square)](https://github.com/un-rohit/Translucent-Copilot/releases/tag/v1.5.1.0)
 [![Platforms](https://img.shields.io/badge/Windows-x64%20%26%20ARM64-0B1220?style=flat-square)](#download--install)
 
-**Translucent Copilot** helps you prepare before an interview and get real-time, resume-grounded assistance during live technical interviews, sales calls, and client meetings — while staying hidden from screen sharing and recordings.
+**Translucent Copilot** helps you prepare before an interview and get real-time, resume-grounded assistance during live technical interviews, sales calls, and client meetings — with Windows DWM screen-share exclusion (`WDA_EXCLUDEFROMCAPTURE` on Windows 10 2004+).
 
 > **New Account Free Trial:** Includes **2 × 10 min Live Copilot sessions** (`20` Live min total) + **10 AI Practice minutes** across Windows Desktop and [livecopilot.in](https://www.livecopilot.in). Paid minutes **never expire**.
 
@@ -20,24 +20,25 @@
 4. [How to Use AI Voice Practice (Mock Interviews & Reports)](#3-ai-voice-practice-mock-interviews)
 5. [Career Toolkit (All 6+ Built-In Tools)](#4-career-toolkit-resume-jobs-prep--negotiation)
 6. [Peer Mocks, Cross-Device Sync & Updates](#5-peer-mocks-cross-device-sync--updates)
-7. [SHA-256 Checksums (`v1.4.2.0`)](#sha-256-checksums-v1420)
+7. [SHA-256 Checksums (`v1.5.1.0`)](#sha-256-checksums-v1510)
 
 ---
 
 ## Download & Install
 
 ### Option 1: Microsoft Store (Recommended)
-- **[Download Translucent Live from Microsoft Store (`9P7MD060DPCZ`)](https://apps.microsoft.com/store/detail/9P7MD060DPCZ?cid=DevShareMCLPCS)** · WinGet: `winget install "Translucent Live"`
+- **[Download Translucent Copilot from Microsoft Store (`9PBMDFDBJ14F`)](https://apps.microsoft.com/store/detail/9PBMDFDBJ14F?cid=DevShareMCLPCS)** · WinGet: `winget install "Translucent Copilot"` (or `winget install 9PBMDFDBJ14F`). *(Consolidates legacy `Translucent Live` `9P7MD060DPCZ` onto `Translucent Copilot` `9PBMDFDBJ14F`; Store certification pending update.)*
 
-### Option 2: Windows Setup Wizard (`.exe`) or `.msix` (`v1.4.2.0`)
+### Option 2: Windows Setup Wizard (`.exe`) or `.msix` (`v1.5.1.0`)
 - **Windows 10 / 11 (x64 — Intel & AMD)**:
-  [Download x64 Setup (.exe)](https://github.com/un-rohit/Translucent-Copilot/releases/download/v1.4.2.0/Translucent-Copilot-v1.4.2.0-Setup-x64.exe) · [Download x64 Direct (.msix)](https://github.com/un-rohit/Translucent-Copilot/releases/download/v1.4.2.0/Translucent-Copilot-v1.4.2.0-x64.msix)
+  [Download x64 Setup (.exe)](https://github.com/un-rohit/Translucent-Copilot/releases/download/v1.5.1.0/Translucent-Copilot-v1.5.1.0-Setup-x64.exe) · [Download x64 Direct (.msix)](https://github.com/un-rohit/Translucent-Copilot/releases/download/v1.5.1.0/Translucent-Copilot-v1.5.1.0-x64.msix)
 - **Windows 11 ARM64 (Snapdragon X / Copilot+ PCs)**:
-  [Download ARM64 Setup (.exe)](https://github.com/un-rohit/Translucent-Copilot/releases/download/v1.4.2.0/Translucent-Copilot-v1.4.2.0-Setup-ARM64.exe) · [Download ARM64 Direct (.msix)](https://github.com/un-rohit/Translucent-Copilot/releases/download/v1.4.2.0/Translucent-Copilot-v1.4.2.0-ARM64.msix)
-- **Quick PowerShell Install**:
+  [Download ARM64 Setup (.exe)](https://github.com/un-rohit/Translucent-Copilot/releases/download/v1.5.1.0/Translucent-Copilot-v1.5.1.0-Setup-ARM64.exe) · [Download ARM64 Direct (.msix)](https://github.com/un-rohit/Translucent-Copilot/releases/download/v1.5.1.0/Translucent-Copilot-v1.5.1.0-ARM64.msix)
+- **PowerShell Installer (Fail-Closed Signing Hold)**:
   ```powershell
   irm https://www.livecopilot.in/install.ps1 | iex
   ```
+  *Note: `install.ps1` enforces strict fail-closed Authenticode & anti-downgrade checks and rejects self-signed dev binaries until public OV/EV code signing is configured. Use Microsoft Store / WinGet or verify the `v1.5.1.0` SHA-256 checksums below manually.*
 - **Also available on Web, macOS & Android** — sign in at [livecopilot.in](https://www.livecopilot.in) using the same account to sync your resume, packs, and reports everywhere.
 
 ---
@@ -60,10 +61,10 @@ Use **Live Copilot** during Zoom, Microsoft Teams, Google Meet, Webex, Discord, 
 
 ![Live Copilot Persona, Web Search & Language Controls](./screenshots/03-instructions-controls.png)
 
-### Step 3: Start Listening in Your Call (Invisible Overlay HUD)
+### Step 3: Start Listening in Your Call (Capture-Excluded Overlay HUD)
 1. Click **Start Live Copilot** at the bottom bar — the translucent floating HUD appears above your meeting window.
-2. When you start sharing your screen, the HUD stays **hidden from Zoom, Teams, Google Meet, and OBS**.
-3. Click **Start listening** to capture meeting system audio and transcribe questions in real time.
+2. When you start sharing your screen, the HUD is excluded from standard Desktop Window Manager screen sharing on **Zoom, Teams, Google Meet, and OBS** (Windows 10 2004+ via `WDA_EXCLUDEFROMCAPTURE`).
+3. Click **Start listening** to capture meeting system audio locally via WASAPI loopback (optional opt-in **Cloud Whisper Boost** sends clips to `/api/ai/transcribe` when enabled).
 
 ![Translucent Floating Overlay HUD Ready](./screenshots/01-live-hud-ready.png)
 
@@ -86,7 +87,7 @@ Open **Settings** from the top-right gear button to fine-tune visibility, audio,
 
 ### General & Stealth Settings
 - **Always on top** & **Hide from taskbar**: Keep the app above coding editors while staying out of the Windows taskbar (reopen anytime from the system tray icon).
-- **Hardware Capture Exclusion**: Hardware display-affinity filtering hides Translucent Copilot windows from screen-share tools while still visible to your eyes.
+- **Screen-Share Exclusion (`WDA_EXCLUDEFROMCAPTURE`)**: Excludes Translucent Copilot windows from standard Desktop Window Manager screen-share capture on Windows 10 2004+ (older builds fall back to `WDA_MONITOR`). Per Microsoft documentation, display affinity does not guarantee exclusion from external cameras, hardware capture cards, or OS window/process inspection.
 - **Capture Visible Mode**: Need to record a demo or take screenshots for setup? Turn on a temporary **5 / 10 / 20 min** timer and click **Restore Stealth Now** anytime.
 - **Display Zoom**: Crisp High-DPI scaling controls (`Ctrl +`, `Ctrl -`, `Ctrl 0`).
 
@@ -175,18 +176,18 @@ Break down CTC fixed/variable/bonus pay into estimated **monthly in-hand salary*
 
 ---
 
-## SHA-256 Checksums (`v1.4.2.0`)
+## SHA-256 Checksums (`v1.5.1.0`)
 
-Verify any downloaded installer against the official hashes in [`v1.4.2.0/SHA256-CHECKSUMS.txt`](./v1.4.2.0/SHA256-CHECKSUMS.txt):
+Verify any downloaded installer against the official hashes in [`v1.5.1.0/SHA256-CHECKSUMS.txt`](https://github.com/un-rohit/Translucent-Copilot/releases/tag/v1.5.1.0):
 
 | File | Architecture | Size | SHA-256 |
 | --- | --- | --- | --- |
-| `Translucent-Copilot-v1.4.2.0-Setup-x64.exe` | Windows x64 | 135.20 MB | `E3A884411F4C5EB80551D1BDC6FD46430D9E0336030B0034E14179CB1B35E048` |
-| `Translucent-Copilot-v1.4.2.0-Setup-ARM64.exe` | Windows ARM64 | 131.10 MB | `22182C72C17858424F79DC84854E4CCA3A4EB5006DF00F8146543E6A08EA0498` |
-| `Translucent-Copilot-v1.4.2.0-x64.msix` | Windows x64 (MSIX) | 141.85 MB | `CAC11CEF06816C88791A4CEF0AA5B9CBAB2F45135BD12A32B9C12CB1C6C0710E` |
-| `Translucent-Copilot-v1.4.2.0-ARM64.msix` | Windows ARM64 (MSIX) | 138.05 MB | `F58FE12233AEC4B3725FABFE9F7B971F60472ED664AC02B486FC95F03190E2EF` |
-| `Translucent-Copilot-v1.4.2.0-MSStore.msix` | Windows x64 (Store) | 141.84 MB | `17CEC18BA8B658EA2CB102A6A0997613606A72B4BB8C24F562C90CECED76D409` |
-| `Translucent-Copilot-v1.4.2.0-MSStore-ARM64.msix` | Windows ARM64 (Store) | 138.04 MB | `D6EF9AD5F22FC1987A294F8E0B1486032F90C7839E8CC840752557BA2B241585` |
+| `Translucent-Copilot-v1.5.1.0-Setup-x64.exe` | Windows x64 | 135.23 MB | `F3252F1685DFAD5DAEABB49726D36929DCB08777D532C740AA9CC59C06C47DD9` |
+| `Translucent-Copilot-v1.5.1.0-Setup-ARM64.exe` | Windows ARM64 | 131.13 MB | `6B7F56138742C8877D78A8E9B3F18CA948899A7A0EC16EF1D724F39668386D69` |
+| `Translucent-Copilot-v1.5.1.0-x64.msix` | Windows x64 (MSIX) | 141.88 MB | `A326BB28F383E19AF39202AB097C4A2459F04D05BD1286BB6CE594C9ADF0484F` |
+| `Translucent-Copilot-v1.5.1.0-ARM64.msix` | Windows ARM64 (MSIX) | 138.09 MB | `B6504B08F9048FDAB96A128A6E9572FD4171CA5C05743FE579F74062D24B5A0D` |
+| `Translucent-Copilot-v1.5.1.0-MSStore.msix` | Windows x64 (Store) | 141.87 MB | `547C7A9AC518D43119F84A9A0FF7C46DF186E726FEAD6CA520C3B5734F5709AA` |
+| `Translucent-Copilot-v1.5.1.0-MSStore-ARM64.msix` | Windows ARM64 (Store) | 138.08 MB | `21FC2F4EB1276248BAFC08E97FDEFB5E448DA08D6E25F4B51999CE05CBBC8CC7` |
 
 ---
 
